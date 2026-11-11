@@ -11,6 +11,8 @@ import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+import utils.transport
+import utils.session
 REPO_ROOT = Path(__file__).resolve().parent.parent
 V2STRINGS_CS = REPO_ROOT / "src" / "OpenClawTray.OnboardingV2" / "V2Strings.cs"
 STRINGS_DIR = REPO_ROOT / "src" / "OpenClaw.Tray.WinUI" / "Strings"
